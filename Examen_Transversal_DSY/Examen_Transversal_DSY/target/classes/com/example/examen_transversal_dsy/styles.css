@@ -1,0 +1,70 @@
+/* 1. Solo la barra superior de los títulos (Código, Tipo, Descripción...) */
+.table-view .column-header-background {
+    -fx-background-color: #C56777;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: #C56777;
+    -fx-border-color: transparent #D38897 transparent transparent;
+    -fx-size: 34px;
+}
+
+/* Texto blanco y negrita en los títulos */
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* 2. Las filas de abajo (blancas y rosado muy clarito alternadas) */
+.table-row-cell {
+    -fx-background-color: #FFFFFF;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #FEEDE3; /* El mismo crema suave de tus ComboBox */
+}
+
+/* Texto oscuro legible en las filas */
+.table-cell {
+    -fx-text-fill: #333333;
+}
+
+/* Fila seleccionada al hacer clic */
+.table-row-cell:selected {
+    -fx-background-color: #D38897;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+/* Encabezado celeste con letra blanca en negrita (igual que Sesiones) */
+.tabla-clientes .column-header,
+.tabla-clientes .column-header-background .filler {
+    -fx-background-color: #82CFEA;
+    -fx-border-color: transparent #FFFFFF transparent transparent;
+}
+
+.tabla-clientes .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Filas alternadas: blanco y celeste muy suave */
+.tabla-clientes .table-row-cell:odd {
+    -fx-background-color: #FFFFFF;
+}
+
+.tabla-clientes .table-row-cell:even {
+    -fx-background-color: #E6F6FD;
+}
+
+/* Fila seleccionada */
+.tabla-clientes .table-row-cell:selected {
+    -fx-background-color: #82CFEA;
+}
+
+.tabla-clientes .table-row-cell:selected .text {
+    -fx-fill: white;
+    -fx-font-weight: bold;
+}
